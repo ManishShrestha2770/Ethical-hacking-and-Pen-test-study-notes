@@ -33,7 +33,7 @@
 - Advantage: optimized, fully loaded environment — no need to install tools individually.
 - Supports low-spec machines and gets frequent updates.
 
-`[Timestamp: 01:23]`
+
 
 ---
 
@@ -59,7 +59,6 @@
 - Heavily terminal-driven; command line proficiency is essential.
 - **Recommended usage:** Not a daily desktop OS — use in VMs or dedicated lab setups (testing networks, CTFs, certifications).
 
-`[Timestamp: 04:29]`
 
 ---
 
@@ -94,7 +93,7 @@
 - `man <command>` — access manual pages for command usage help.
 - `sudo <command>` — runs commands with administrative privileges (prompts for password). Use carefully.
 
-`[Timestamp: 07:48]`
+
 
 ---
 
@@ -124,7 +123,7 @@
 - Most vulnerabilities occur in **dynamic** websites due to interaction between user input and backend logic.
 - Understanding website internals is crucial for locating potential vulnerabilities.
 
-`[Timestamp: 11:58]`
+
 
 ---
 
@@ -142,7 +141,7 @@ A structured 5-step process:
 
 > ⚠️ **Ethical rule:** Never hack without explicit permission. Practice in safe labs and CTFs like DVWA, Metasploitable, WebGoat.
 
-`[Timestamp: 16:16]`
+
 
 ---
 
@@ -165,7 +164,7 @@ whois example.com
 ```
 Outputs registrar info, domain status, and name servers.
 
-`[Timestamp: 20:00]`
+
 
 ---
 
@@ -188,7 +187,7 @@ Knowing the tech stack empowers targeted testing strategies:
 
 - Findings shape ethical hacking approach: attack vectors for specific CMS, known vulnerabilities for platforms.
 
-`[Timestamp: 24:25]`
+
 
 ---
 
@@ -218,7 +217,6 @@ DNS records map domain names to IP addresses and provide other domain-related in
 - Reverse DNS lookup helps find hostnames from IPs and may reveal hidden environments or subdomains.
 - DNS recon is **passive** and does not alert the target server.
 
-`[Timestamp: 28:22]`
 
 ---
 
@@ -238,7 +236,6 @@ Subdomains (e.g., `admin.example.com`) often host internal tools, login portals,
 
 > ⚠️ Only scan subdomains for domains you own or have explicit permission to test.
 
-`[Timestamp: 32:53]`
 
 ---
 
@@ -258,7 +255,7 @@ Search for hidden files and folders not linked on visible pages but still access
 - Scan results filtered by HTTP status code **200 (OK)** are the priority for manual examination.
 - Use manual browsing, Burp Suite, or other tools to inspect found directories and assess vulnerabilities (open login, upload points, backup exposures).
 
-`[Timestamp: 37:24]`
+
 
 ---
 
@@ -276,7 +273,7 @@ Search for hidden files and folders not linked on visible pages but still access
 - Check file extensions, MIME types, rename files, store files outside web root, disable script execution, limit upload size.
 - Test multiple file types, client-side vs server-side filters, and content-based verification.
 
-`[Timestamp: 42:24]`
+
 
 ---
 
@@ -297,7 +294,7 @@ Search for hidden files and folders not linked on visible pages but still access
 
 - **Burp Repeater** and **Burp Intruder** are automation tools (covered in future modules).
 
-`[Timestamp: 50:19]`
+
 
 ---
 
@@ -320,7 +317,6 @@ Search for hidden files and folders not linked on visible pages but still access
 - Web Application Firewall (WAF) usage.
 - Monitor outgoing connections.
 
-`[Timestamp: 59:23]`
 
 ---
 
@@ -348,7 +344,7 @@ File upload risk arises from server-side interaction with user-supplied files.
 - No logging.
 - Improper filename sanitization.
 
-`[Timestamp: 01:05:00]`
+
 
 ---
 
@@ -366,7 +362,6 @@ File upload risk arises from server-side interaction with user-supplied files.
 - **Root cause:** input passed unsanitized to a shell command, leading to execution of unintended commands.
 - Command injection is an extremely dangerous vulnerability with potential for full system compromise.
 
-`[Timestamp: 01:13:52]`
 
 ---
 
@@ -388,7 +383,6 @@ File upload risk arises from server-side interaction with user-supplied files.
 - Run app with least-privilege user accounts.
 - Isolate processes via containers for damage control.
 
-`[Timestamp: 01:18:26]`
 
 ---
 
